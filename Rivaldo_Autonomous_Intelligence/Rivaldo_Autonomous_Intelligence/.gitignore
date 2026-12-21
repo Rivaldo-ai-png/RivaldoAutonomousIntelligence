@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+.streamlit/secrets.toml
+*.db
+generated_reports/
+data/inbox/*
+!data/inbox/.gitkeep
